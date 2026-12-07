@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Pretendard Variable', 'Pretendard', 'Saira', sans-serif;
+}
+
+#canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
